@@ -1,8 +1,8 @@
 #!/bin/bash -x
 
 name=$1
-archive=$(echo $name | sed "s/.apk/.zip/")
-folder=$(echo $name | sed "s/.apk//")
+archive=$(echo $name | sed "s/\.apk/\.zip/")
+folder=$(echo $name | sed "s/\.apk//")
 destination="$folder"_images
 
 cp $name "$name".bak
